@@ -29,5 +29,11 @@
       "none" : [ "Cardiganshire Constabulary register of criminals (annotated with IMMARKUS)" ]
     },
     "type" : "Manifest"
+  }, {
+    "id" : "https://iiif-test.github.io/June-2026/manifests/pcw_letter.json",
+    "label" : {
+      "en" : [ "Note from Volant to Sister Alice" ]
+    },
+    "type" : "Manifest"
   } ]
 }
