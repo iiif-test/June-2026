@@ -9,87 +9,6 @@
     },
     "items": [
         {
-            "id": "https://iiif-test.github.io/June-2026/images/background_zoom/canvas/",
-            "type": "Canvas",
-            "label": {
-                "none": [
-                    "background_zoom"
-                ]
-            },
-            "height": 720,
-            "width": 1080,
-            "items": [
-                {
-                    "id": "https://iiif-test.github.io/June-2026/images/background_zoom/annotation/AnnoPage",
-                    "type": "AnnotationPage",
-                    "items": [
-                        {
-                            "id": "https://iiif-test.github.io/June-2026/images/background_zoom/annotation/",
-                            "type": "Annotation",
-                            "motivation": "painting",
-                            "body": {
-                                "id": "https://iiif-test.github.io/June-2026/images/background_zoom/full/full/0/default.jpg",
-                                "type": "Image",
-                                "service": [
-                                    {
-                                        "tiles": [
-                                            {
-                                                "scaleFactors": [
-                                                    32,
-                                                    16,
-                                                    8,
-                                                    4,
-                                                    2,
-                                                    1
-                                                ],
-                                                "width": 1024,
-                                                "height": 1024
-                                            }
-                                        ],
-                                        "protocol": "http://iiif.io/api/image",
-                                        "sizes": [
-                                            {
-                                                "width": 34,
-                                                "height": 23
-                                            },
-                                            {
-                                                "width": 68,
-                                                "height": 45
-                                            },
-                                            {
-                                                "width": 135,
-                                                "height": 90
-                                            },
-                                            {
-                                                "width": 270,
-                                                "height": 180
-                                            },
-                                            {
-                                                "width": 540,
-                                                "height": 360
-                                            },
-                                            {
-                                                "width": 1080,
-                                                "height": 720
-                                            }
-                                        ],
-                                        "profile": "http://iiif.io/api/image/2/level0.json",
-                                        "width": 1080,
-                                        "@id": "https://iiif-test.github.io/June-2026/images/background_zoom",
-                                        "@context": "http://iiif.io/api/image/2/context.json",
-                                        "height": 720,
-                                        "@type": "ImageService2"
-                                    }
-                                ],
-                                "format": "image/jpeg"
-                            },
-                            "target": "https://iiif-test.github.io/June-2026/images/background_zoom/canvas/"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
             "id": "https://iiif-test.github.io/June-2026/images/IMG_8720/canvas/",
             "type": "Canvas",
             "label": {
@@ -165,6 +84,87 @@
                                 "format": "image/jpeg"
                             },
                             "target": "https://iiif-test.github.io/June-2026/images/IMG_8720/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "IMG_8724"
+                ]
+            },
+            "height": 3024,
+            "width": 4032,
+            "items": [
+                {
+                    "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/full/max/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 126,
+                                                "height": 95
+                                            },
+                                            {
+                                                "width": 252,
+                                                "height": 189
+                                            },
+                                            {
+                                                "width": 504,
+                                                "height": 378
+                                            },
+                                            {
+                                                "width": 1008,
+                                                "height": 756
+                                            },
+                                            {
+                                                "width": 2016,
+                                                "height": 1512
+                                            },
+                                            {
+                                                "width": 4032,
+                                                "height": 3024
+                                            }
+                                        ],
+                                        "profile": "level0",
+                                        "width": 4032,
+                                        "id": "https://iiif-test.github.io/June-2026/images/IMG_8724",
+                                        "type": "ImageService3",
+                                        "@context": "http://iiif.io/api/image/3/context.json",
+                                        "height": 3024
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://iiif-test.github.io/June-2026/images/IMG_8724/canvas/"
                         }
                     ]
                 }
@@ -252,26 +252,26 @@
             ]
         },
         {
-            "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/canvas/",
+            "id": "https://iiif-test.github.io/June-2026/images/background_zoom/canvas/",
             "type": "Canvas",
             "label": {
                 "none": [
-                    "IMG_8724"
+                    "background_zoom"
                 ]
             },
-            "height": 3024,
-            "width": 4032,
+            "height": 720,
+            "width": 1080,
             "items": [
                 {
-                    "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/annotation/AnnoPage",
+                    "id": "https://iiif-test.github.io/June-2026/images/background_zoom/annotation/AnnoPage",
                     "type": "AnnotationPage",
                     "items": [
                         {
-                            "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/annotation/",
+                            "id": "https://iiif-test.github.io/June-2026/images/background_zoom/annotation/",
                             "type": "Annotation",
                             "motivation": "painting",
                             "body": {
-                                "id": "https://iiif-test.github.io/June-2026/images/IMG_8724/full/max/0/default.jpg",
+                                "id": "https://iiif-test.github.io/June-2026/images/background_zoom/full/full/0/default.jpg",
                                 "type": "Image",
                                 "service": [
                                     {
@@ -292,41 +292,122 @@
                                         "protocol": "http://iiif.io/api/image",
                                         "sizes": [
                                             {
-                                                "width": 126,
-                                                "height": 95
+                                                "width": 34,
+                                                "height": 23
                                             },
                                             {
-                                                "width": 252,
-                                                "height": 189
+                                                "width": 68,
+                                                "height": 45
                                             },
                                             {
-                                                "width": 504,
-                                                "height": 378
+                                                "width": 135,
+                                                "height": 90
                                             },
                                             {
-                                                "width": 1008,
-                                                "height": 756
+                                                "width": 270,
+                                                "height": 180
                                             },
                                             {
-                                                "width": 2016,
-                                                "height": 1512
+                                                "width": 540,
+                                                "height": 360
                                             },
                                             {
-                                                "width": 4032,
-                                                "height": 3024
+                                                "width": 1080,
+                                                "height": 720
                                             }
                                         ],
-                                        "profile": "level0",
-                                        "width": 4032,
-                                        "id": "https://iiif-test.github.io/June-2026/images/IMG_8724",
-                                        "type": "ImageService3",
-                                        "@context": "http://iiif.io/api/image/3/context.json",
-                                        "height": 3024
+                                        "profile": "http://iiif.io/api/image/2/level0.json",
+                                        "width": 1080,
+                                        "@id": "https://iiif-test.github.io/June-2026/images/background_zoom",
+                                        "@context": "http://iiif.io/api/image/2/context.json",
+                                        "height": 720,
+                                        "@type": "ImageService2"
                                     }
                                 ],
                                 "format": "image/jpeg"
                             },
-                            "target": "https://iiif-test.github.io/June-2026/images/IMG_8724/canvas/"
+                            "target": "https://iiif-test.github.io/June-2026/images/background_zoom/canvas/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice/canvas/",
+            "type": "Canvas",
+            "label": {
+                "none": [
+                    "note_from_volant_to_sister_alice"
+                ]
+            },
+            "height": 1024,
+            "width": 651,
+            "items": [
+                {
+                    "id": "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice/annotation/AnnoPage",
+                    "type": "AnnotationPage",
+                    "items": [
+                        {
+                            "id": "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice/annotation/",
+                            "type": "Annotation",
+                            "motivation": "painting",
+                            "body": {
+                                "id": "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice/full/max/0/default.jpg",
+                                "type": "Image",
+                                "service": [
+                                    {
+                                        "tiles": [
+                                            {
+                                                "scaleFactors": [
+                                                    32,
+                                                    16,
+                                                    8,
+                                                    4,
+                                                    2,
+                                                    1
+                                                ],
+                                                "width": 1024,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "protocol": "http://iiif.io/api/image",
+                                        "sizes": [
+                                            {
+                                                "width": 21,
+                                                "height": 32
+                                            },
+                                            {
+                                                "width": 41,
+                                                "height": 64
+                                            },
+                                            {
+                                                "width": 82,
+                                                "height": 128
+                                            },
+                                            {
+                                                "width": 163,
+                                                "height": 256
+                                            },
+                                            {
+                                                "width": 326,
+                                                "height": 512
+                                            },
+                                            {
+                                                "width": 651,
+                                                "height": 1024
+                                            }
+                                        ],
+                                        "profile": "level0",
+                                        "width": 651,
+                                        "id": "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice",
+                                        "type": "ImageService3",
+                                        "@context": "http://iiif.io/api/image/3/context.json",
+                                        "height": 1024
+                                    }
+                                ],
+                                "format": "image/jpeg"
+                            },
+                            "target": "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice/canvas/"
                         }
                     ]
                 }

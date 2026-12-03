@@ -1,0 +1,33 @@
+{
+  "tiles" : [ {
+    "scaleFactors" : [ 32, 16, 8, 4, 2, 1 ],
+    "width" : 1024,
+    "height" : 1024
+  } ],
+  "protocol" : "http://iiif.io/api/image",
+  "sizes" : [ {
+    "width" : 21,
+    "height" : 32
+  }, {
+    "width" : 41,
+    "height" : 64
+  }, {
+    "width" : 82,
+    "height" : 128
+  }, {
+    "width" : 163,
+    "height" : 256
+  }, {
+    "width" : 326,
+    "height" : 512
+  }, {
+    "width" : 651,
+    "height" : 1024
+  } ],
+  "profile" : "level0",
+  "width" : 651,
+  "id" : "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice",
+  "type" : "ImageService3",
+  "@context" : "http://iiif.io/api/image/3/context.json",
+  "height" : 1024
+}
