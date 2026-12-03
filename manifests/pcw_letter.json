@@ -1,0 +1,94 @@
+{
+  "@context" : "http://iiif.io/api/presentation/3/context.json",
+  "id" : "https://iiif-test.github.io/June-2026/manifests/pcw_letter.json",
+  "type" : "Manifest",
+  "label" : {
+    "en" : [ "Note from Volant to Sister Alice" ]
+  },
+  "metadata" : [ {
+    "label" : {
+      "en" : [ "Created" ]
+    },
+    "value" : {
+      "en" : [ "2016-11-10" ]
+    }
+  }, {
+    "label" : {
+      "en" : [ "Author" ]
+    },
+    "value" : {
+      "en" : [ "themaritimearchive.com" ]
+    }
+  } ],
+  "items" : [ {
+    "id" : "https://example.org/820d4627-9968-4ecd-91ba-8d18f419b0d3/canvas/r0ic0nkuv8-mx6vlgra",
+    "type" : "Canvas",
+    "height" : 1024,
+    "width" : 651,
+    "label" : {
+      "en" : [ "Untitled canvas" ]
+    },
+    "thumbnail" : [ {
+      "id" : "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice/full/326,/0/default.jpg",
+      "type" : "Image",
+      "format" : "image/jpeg",
+      "height" : 512,
+      "width" : 326,
+      "service" : [ {
+        "id" : "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice",
+        "type" : "ImageService3",
+        "profile" : "level0",
+        "width" : 651,
+        "height" : 1024,
+        "sizes" : [ {
+          "width" : 21,
+          "height" : 32
+        }, {
+          "width" : 41,
+          "height" : 64
+        }, {
+          "width" : 82,
+          "height" : 128
+        }, {
+          "width" : 163,
+          "height" : 256
+        }, {
+          "width" : 326,
+          "height" : 512
+        }, {
+          "width" : 651,
+          "height" : 1024
+        } ],
+        "tiles" : [ {
+          "scaleFactors" : [ 32, 16, 8, 4, 2, 1 ],
+          "width" : 1024,
+          "height" : 1024
+        } ]
+      } ]
+    } ],
+    "items" : [ {
+      "id" : "https://example.org/820d4627-9968-4ecd-91ba-8d18f419b0d3/canvas/r0ic0nkuv8-mx6vlgra/annotation-page/bmxmhiznu7-mx6vlgra",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://example.org/820d4627-9968-4ecd-91ba-8d18f419b0d3/annotation/rr9cz8okytp-mx6vlgra",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "target" : "https://example.org/820d4627-9968-4ecd-91ba-8d18f419b0d3/canvas/r0ic0nkuv8-mx6vlgra",
+        "body" : {
+          "id" : "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/jpeg",
+          "height" : 1024,
+          "width" : 651,
+          "service" : [ {
+            "id" : "https://iiif-test.github.io/June-2026/images/note_from_volant_to_sister_alice",
+            "type" : "ImageService3",
+            "profile" : "level0",
+            "width" : 651,
+            "height" : 1024
+          } ]
+        }
+      } ]
+    } ]
+  } ]
+}
